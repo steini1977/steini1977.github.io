@@ -88,7 +88,7 @@ function draw() {
       SumRed = floor(SumRed * (1/5));
       SumGreen = floor(SumGreen * (1/5));
       SumBlue = floor(SumBlue * (1/5));
-      CharCol=[255,255,255]
+      CharCol=[255,255,255];
       test=false;
       if (SumRed < 64 && SumGreen < 64 && SumBlue < 64){CharCol=[0,0,0];cout = cout + 'a';test=true;}
       if (SumRed > 127 && SumGreen < 128 && SumBlue < 128){CharCol=[200,0,0];cout = cout + 'c';test=true;}
