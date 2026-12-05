@@ -1,4 +1,4 @@
-let test;
+//let test;
 let inp; // button object
 let img; // image object
 let pout = ""; // data char points
@@ -88,8 +88,8 @@ function draw() {
       SumRed = floor(SumRed * (1/5));
       SumGreen = floor(SumGreen * (1/5));
       SumBlue = floor(SumBlue * (1/5));
-      CharCol=[255,255,255];
-      test=false;
+      CharCol=[255,255,255]
+    //  test=false;
       if (SumRed < 64 && SumGreen < 64 && SumBlue < 64){CharCol=[0,0,0];cout = cout + 'a';test=true;}
       if (SumRed > 127 && SumGreen < 128 && SumBlue < 128){CharCol=[200,0,0];cout = cout + 'c';test=true;}
       if (SumRed < 128 && SumGreen > 127 && SumBlue < 128){CharCol=[0,200,0];cout = cout + 'f';test=true;}
@@ -98,7 +98,7 @@ function draw() {
       if (SumRed > 127 && SumGreen < 128 && SumBlue > 127){CharCol=[200,0,200];cout = cout + 'e';test=true;}
       if (SumRed < 128 && SumGreen > 127 && SumBlue > 127){CharCol=[0,200,200];cout = cout + 'd';test=true;}
       if (SumRed > 127 && SumGreen > 127 && SumBlue > 127){CharCol=[255,255,255];cout = cout + 'p';test=true;}
-      if (test == false){cout = cout + 'a';}
+    //  if (test == false){cout = cout + 'a';}
       byte = 0;
       if (test[0] > 64){byte += 1}
       if (test[1] > 64){byte += 2}
