@@ -1,3 +1,4 @@
+let test;
 let inp; // button object
 let img; // image object
 let pout = ""; // data char points
@@ -88,14 +89,16 @@ function draw() {
       SumGreen = floor(SumGreen * (1/5));
       SumBlue = floor(SumBlue * (1/5));
       CharCol=[255,255,255]
-      if (SumRed < 64 && SumGreen < 64 && SumBlue < 64){CharCol=[0,0,0];cout = cout + 'a'}
-      if (SumRed > 127 && SumGreen < 128 && SumBlue < 128){CharCol=[200,0,0];cout = cout + 'c'}
-      if (SumRed < 128 && SumGreen > 127 && SumBlue < 128){CharCol=[0,200,0];cout = cout + 'f'}
-      if (SumRed < 128 && SumGreen < 128 && SumBlue > 127){CharCol=[0,0,200];cout = cout + 'g'}
-      if (SumRed > 127 && SumGreen > 127 && SumBlue < 128){CharCol=[200,200,0];cout = cout + 'h'}
-      if (SumRed > 127 && SumGreen < 128 && SumBlue > 127){CharCol=[200,0,200];cout = cout + 'e'}
-      if (SumRed < 128 && SumGreen > 127 && SumBlue > 127){CharCol=[0,200,200];cout = cout + 'd'}
-      if (SumRed > 127 && SumGreen > 127 && SumBlue > 127){CharCol=[255,255,255];cout = cout + 'p'}
+      test=false;
+      if (SumRed < 64 && SumGreen < 64 && SumBlue < 64){CharCol=[0,0,0];cout = cout + 'a';test=true;}
+      if (SumRed > 127 && SumGreen < 128 && SumBlue < 128){CharCol=[200,0,0];cout = cout + 'c';test=true;}
+      if (SumRed < 128 && SumGreen > 127 && SumBlue < 128){CharCol=[0,200,0];cout = cout + 'f';test=true;}
+      if (SumRed < 128 && SumGreen < 128 && SumBlue > 127){CharCol=[0,0,200];cout = cout + 'g';test=true;}
+      if (SumRed > 127 && SumGreen > 127 && SumBlue < 128){CharCol=[200,200,0];cout = cout + 'h';test=true;}
+      if (SumRed > 127 && SumGreen < 128 && SumBlue > 127){CharCol=[200,0,200];cout = cout + 'e';test=true;}
+      if (SumRed < 128 && SumGreen > 127 && SumBlue > 127){CharCol=[0,200,200];cout = cout + 'd';test=true;}
+      if (SumRed > 127 && SumGreen > 127 && SumBlue > 127){CharCol=[255,255,255];cout = cout + 'p';test=true;}
+      if (test == false){cout = cout + 'a';}
       byte = 0;
       if (test[0] > 64){byte += 1}
       if (test[1] > 64){byte += 2}
