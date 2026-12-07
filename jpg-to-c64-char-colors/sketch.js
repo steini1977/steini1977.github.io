@@ -27,7 +27,7 @@ function setup() {
   prg = prg + '210 for x=0 to 39<br>'
   prg = prg + '215 ch$=mid$(line$(y),x+1,1)<br>'
   prg = prg + '216 co$=mid$(line$(y+25),x+1,1)<br>'
-  prg = prg + '217 poke 55296+x+40*y,asc(co$)-65<br>'
+  prg = prg + '217 poke 55296+x+40*y,1+asc(co$)-64<br>'
   prg = prg + '220 if ch$="a" then poke1024+x+40*y,126<br>'
   prg = prg + '225 if ch$="b" then poke1024+x+40*y,124<br>'
   prg = prg + '230 if ch$="c" then poke1024+x+40*y,226<br>'
